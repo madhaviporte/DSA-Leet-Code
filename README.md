@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhaviporte/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0283-move-zeroes) |
@@ -425,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/madhaviporte/DSA/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/madhaviporte/DSA-Leet-Code/tree/master/0242-valid-anagram) |
